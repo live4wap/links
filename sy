@@ -1,8 +1,9 @@
 [
     {
-        "id": "2011671",
-        "id1": "1000009246",
-        "id2": "sethd",
+        "id": "1",
+        "id1": "2011671",
+        "id2": "1000009246",
+        "id3": "sethd",
         "name": "SETHD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png",
         "genre": "Entertainment",
@@ -11,9 +12,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011671/SETHD/master.m3u8"
     },
     {
-        "id": "2011749",
-        "id1": "1000009248",
-        "id2": "sabhd",
+        "id": "2",
+        "id1": "2011749",
+        "id2": "1000009248",
+        "id3": "sabhd",
         "name": "SABHD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png",
         "genre": "Entertainment",
@@ -22,9 +24,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011749/SABHD/master.m3u8"
     },
     {
-        "id": "2011740",
-        "id1": "1000009259",
-        "id2": "marathi",
+        "id": "3",
+        "id1": "2011740",
+        "id2": "1000009259",
+        "id3": "marathi",
         "name": "SonyMarathi",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png",
         "genre": "Entertainment",
@@ -33,9 +36,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011740/SonyMarathi/master.m3u8"
     },
     {
-        "id": "2011741",
-        "id1": "1000009273",
-        "id2": "pal",
+        "id": "4",
+        "id1": "2011741",
+        "id2": "1000009273",
+        "id3": "pal",
         "name": "SonyPalSD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pal.png",
         "genre": "Movies",
@@ -44,9 +48,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011741/SonyPalSD/master.m3u8"
     },
     {
-        "id": "2011641",
-        "id1": "1000009255",
-        "id2": "aath",
+        "id": "5",
+        "id1": "2011641",
+        "id2": "1000009255",
+        "id3": "aath",
         "name": "SonyAathSD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_aath.png",
         "genre": "Entertainment",
@@ -55,9 +60,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011641/SonyAathSD/master.m3u8"
     },
     {
-        "id": "2011746",
-        "id1": "1000001971",
-        "id2": "yay",
+        "id": "6",
+        "id1": "2011746",
+        "id2": "1000001971",
+        "id3": "yay",
         "name": "SonyYaySD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Yay_Hindi.png",
         "genre": "Kids",
@@ -66,9 +72,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011746/SonyYaySD/master.m3u8"
     },
     {
-        "id": "2011670",
-        "id1": "1000009247",
-        "id2": "maxhd",
+        "id": "7",
+        "id1": "2011670",
+        "id2": "1000009247",
+        "id3": "maxhd",
         "name": "SonyMaxhd",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png",
         "genre": "Movies",
@@ -77,9 +84,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011670/SonyMaxhd/master.m3u8"
     },
     {
-        "id": "2011745",
-        "id1": "1000009249",
-        "id2": "max",
+        "id": "8",
+        "id1": "2011745",
+        "id2": "1000009249",
+        "id3": "max",
         "name": "SonyMaxSD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_SD.png",
         "genre": "Movies",
@@ -88,9 +96,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011745/SonyMaxSD/master.m3u8"
     },
     {
-        "id": "2011906",
-        "id1": "1000009253",
-        "id2": "wah",
+        "id": "9",
+        "id1": "2011906",
+        "id2": "1000009253",
+        "id3": "wah",
         "name": "SonyWah",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Wah.png",
         "genre": "Movies",
@@ -99,9 +108,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011906/SonyWah/master.m3u8"
     },
     {
-        "id": "2011908",
-        "id1": "1000044878",
-        "id2": "max2",
+        "id": "10",
+        "id1": "2011908",
+        "id2": "1000044878",
+        "id3": "max2",
         "name": "MAX2",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_MAX2.png",
         "genre": "Movies",
@@ -110,9 +120,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011908/MAX2/master.m3u8"
     },
     {
-        "id": "2011748",
-        "id1": "1000009258",
-        "id2": "pixhd",
+        "id": "11",
+        "id1": "2011748",
+        "id2": "1000009258",
+        "id3": "pixhd",
         "name": "PIXHD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pix_HD.png",
         "genre": "Movies",
@@ -121,9 +132,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011748/PIXHD/master.m3u8"
     },
     {
-        "id": "2011747",
-        "id1": "1000009276",
-        "id2": "ten1hd",
+        "id": "12",
+        "id1": "2011747",
+        "id2": "1000009276",
+        "id3": "ten1hd",
         "name": "TEN1HD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png",
         "genre": "Sports",
@@ -132,9 +144,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011747/TEN1HD/master.m3u8"
     },
     {
-        "id": "2011739",
-        "id1": "1000009280",
-        "id2": "ten1",
+        "id": "13",
+        "id1": "2011739",
+        "id2": "1000009280",
+        "id3": "ten1",
         "name": "TEN1SD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten_1.png",
         "genre": "Sports",
@@ -143,9 +156,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2011739/TEN1SD/master.m3u8"
     },
     {
-        "id": "2020434",
-        "id1": "1000009277",
-        "id2": "ten2hd",
+        "id": "14",
+        "id1": "2020434",
+        "id2": "1000009277",
+        "id3": "ten2hd",
         "name": "TEN2HD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png",
         "genre": "Sports",
@@ -154,9 +168,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020434/TEN2HD/master.m3u8"
     },
     {
-        "id": "2020590",
-        "id1": "1000009279",
-        "id2": "ten2",
+        "id": "15",
+        "id1": "2020590",
+        "id2": "1000009279",
+        "id3": "ten2",
         "name": "TEN2SD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png",
         "genre": "Sports",
@@ -165,9 +180,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020590/TEN2SD/master.m3u8"
     },
     {
-        "id": "2020591",
-        "id1": "1000009278",
-        "id2": "ten3hd",
+        "id": "16",
+        "id1": "2020591",
+        "id2": "1000009278",
+        "id3": "ten3hd",
         "name": "TEN3HD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png",
         "genre": "Sports",
@@ -176,9 +192,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020591/TEN3HD/master.m3u8"
     },
     {
-        "id": "2020592",
-        "id1": "1000009283",
-        "id2": "ten3",
+        "id": "17",
+        "id1": "2020592",
+        "id2": "1000009283",
+        "id3": "ten3",
         "name": "TEN3SD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png",
         "genre": "Sports",
@@ -187,9 +204,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020592/TEN3SD/master.m3u8"
     },
     {
-        "id": "2020589",
-        "id1": "1000119186",
-        "id2": "ten4hd",
+        "id": "18",
+        "id1": "2020589",
+        "id2": "1000119186",
+        "id3": "ten4hd",
         "name": "ten4hd",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten_4_HD_Telugu.png",
         "genre": "Sports",
@@ -198,9 +216,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020589/ten4hd/master.m3u8"
     },
     {
-        "id": "2020437",
-        "id1": "1000119187",
-        "id2": "ten4",
+        "id": "19",
+        "id1": "2020437",
+        "id2": "1000119187",
+        "id3": "ten4",
         "name": "ten4sd",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ten_4_Telugu.png",
         "genre": "Sports",
@@ -209,9 +228,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020437/ten4sd/master.m3u8"
     },
     {
-        "id": "2020593",
-        "id1": "1000009281",
-        "id2": "ten5hd",
+        "id": "20",
+        "id1": "2020593",
+        "id2": "1000009281",
+        "id3": "ten5hd",
         "name": "SONYSIXHD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png",
         "genre": "Sports",
@@ -220,9 +240,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020593/SONYSIXHD/master.m3u8"
     },
     {
-        "id": "2020594",
-        "id1": "1000009281",
-        "id2": "ten5",
+        "id": "21",
+        "id1": "2020594",
+        "id2": "1000009281",
+        "id3": "ten5",
         "name": "SONYSIXSD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png",
         "genre": "Sports",
@@ -231,9 +252,10 @@
         "url": "https://sony247channels.akamaized.net/hls/live/2020594/SONYSIXSD/master.m3u8"
     },
     {
-        "id": "2011907",
-        "id1": "821",
-        "id2": "bbcearthhd",
+        "id": "22",
+        "id1": "2011907",
+        "id2": "821",
+        "id3": "bbcearthhd",
         "name": "SonyBBCEarthHD",
         "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png",
         "genre": "Infotainment",
