@@ -1,0 +1,395 @@
+[
+  {
+    "id": "a-sports",
+    "name": "A sports",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/a-sports.png",
+    "url": "https://live.msnetworks.net/a-sports/720p.m3u8",
+    "url1": "https://live.msnetworks.net/a-sports/480p.m3u8",
+    "url2": "https://live.msnetworks.net/a-sports/360p.m3u8",
+    "url3": "https://live.msnetworks.net/a-sports/240p.m3u8",
+    "url4": "https://live.msnetworks.net/a-sports/144p.m3u8"
+  },
+  {
+    "id": "ptv-sports",
+    "name": "Ptv sports",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ptv-sports.png",
+    "url": "https://live.msnetworks.net/ptv-sports/720p.m3u8",
+    "url1": "https://live.msnetworks.net/ptv-sports/480p.m3u8",
+    "url2": "https://live.msnetworks.net/ptv-sports/360p.m3u8",
+    "url3": "https://live.msnetworks.net/ptv-sports/240p.m3u8",
+    "url4": "https://live.msnetworks.net/ptv-sports/144p.m3u8"
+  },
+  {
+    "id": "ten-sports",
+    "name": "Ten sports",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ten-sports.png",
+    "url": "https://live.msnetworks.net/ten-sports/720p.m3u8",
+    "url1": "https://live.msnetworks.net/ten-sports/480p.m3u8",
+    "url2": "https://live.msnetworks.net/ten-sports/360p.m3u8",
+    "url3": "https://live.msnetworks.net/ten-sports/240p.m3u8",
+    "url4": "https://live.msnetworks.net/ten-sports/144p.m3u8"
+  },
+  {
+    "id": "ary-digital",
+    "name": "Ary digital",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ary-digital.png",
+    "url": "https://live.msnetworks.net/ary-digital/720p.m3u8",
+    "url1": "https://live.msnetworks.net/ary-digital/480p.m3u8",
+    "url2": "https://live.msnetworks.net/ary-digital/360p.m3u8",
+    "url3": "https://live.msnetworks.net/ary-digital/240p.m3u8",
+    "url4": "https://live.msnetworks.net/ary-digital/144p.m3u8"
+  },
+  {
+    "id": "geo-ent",
+    "name": "Geo Ent",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/geo-entertainment.png",
+    "url": "https://live.msnetworks.net/geo-ent/720p.m3u8",
+    "url1": "https://live.msnetworks.net/geo-ent/480p.m3u8",
+    "url2": "https://live.msnetworks.net/geo-ent/360p.m3u8",
+    "url3": "https://live.msnetworks.net/geo-ent/240p.m3u8",
+    "url4": "https://live.msnetworks.net/geo-ent/144p.m3u8"
+  },
+  {
+    "id": "express-ent",
+    "name": "Express ent",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/express-entertainment.png",
+    "url": "https://live.msnetworks.net/express-ent/720p.m3u8",
+    "url1": "https://live.msnetworks.net/express-ent/480p.m3u8",
+    "url2": "https://live.msnetworks.net/express-ent/360p.m3u8",
+    "url3": "https://live.msnetworks.net/express-ent/240p.m3u8",
+    "url4": "https://live.msnetworks.net/express-ent/144p.m3u8"
+  },
+  {
+    "id": "hum-sitaray",
+    "name": "Hum Sitaray",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/hum-sitaray.png",
+    "url": "https://live.msnetworks.net/hum-sitaray/480p.m3u8",
+    "url1": "https://live.msnetworks.net/hum-sitaray/360p.m3u8",
+    "url2": "https://live.msnetworks.net/hum-sitaray/240p.m3u8",
+    "url3": "https://live.msnetworks.net/hum-sitaray/144p.m3u8"
+  },
+  {
+    "id": "green-tv",
+    "name": "Green tv",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/green-tv.png",
+    "url": "https://live.msnetworks.net/green-tv/720p.m3u8",
+    "url1": "https://live.msnetworks.net/green-tv/480p.m3u8",
+    "url2": "https://live.msnetworks.net/green-tv/360p.m3u8",
+    "url3": "https://live.msnetworks.net/green-tv/240p.m3u8",
+    "url4": "https://live.msnetworks.net/green-tv/144p.m3u8"
+  },
+  {
+    "id": "aan-tv",
+    "name": "Aan tv",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/aan-tv.png",
+    "url": "https://live.msnetworks.net/aan-tv/720p.m3u8",
+    "url1": "https://live.msnetworks.net/aan-tv/480p.m3u8",
+    "url2": "https://live.msnetworks.net/aan-tv/360p.m3u8",
+    "url3": "https://live.msnetworks.net/aan-tv/240p.m3u8",
+    "url4": "https://live.msnetworks.net/aan-tv/144p.m3u8"
+  },
+  {
+    "id": "aur-life",
+    "name": "Aur life",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/aur-life.png",
+    "url": "https://live.msnetworks.net/aur-life/720p.m3u8",
+    "url1": "https://live.msnetworks.net/aur-life/480p.m3u8",
+    "url2": "https://live.msnetworks.net/aur-life/360p.m3u8",
+    "url3": "https://live.msnetworks.net/aur-life/240p.m3u8",
+    "url4": "https://live.msnetworks.net/aur-life/144p.m3u8"
+  },
+  {
+    "id": "axn",
+    "name": "AXN",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/axn.png",
+    "url": "https://live.msnetworks.net/axn/720p.m3u8",
+    "url1": "https://live.msnetworks.net/axn/480p.m3u8",
+    "url2": "https://live.msnetworks.net/axn/360p.m3u8",
+    "url3": "https://live.msnetworks.net/axn/240p.m3u8",
+    "url4": "https://live.msnetworks.net/axn/144p.m3u8"
+  },
+  {
+    "id": "ptv-home",
+    "name": "Ptv home",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ptv-home.png",
+    "url": "https://live.msnetworks.net/ptv-home/720p.m3u8",
+    "url1": "https://live.msnetworks.net/ptv-home/480p.m3u8",
+    "url2": "https://live.msnetworks.net/ptv-home/360p.m3u8",
+    "url3": "https://live.msnetworks.net/ptv-home/240p.m3u8",
+    "url4": "https://live.msnetworks.net/ptv-home/144p.m3u8"
+  },
+  {
+    "id": "ptv-global",
+    "name": "Ptv global",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ptv-global.png",
+    "url": "https://live.msnetworks.net/ptv-global/720p.m3u8",
+    "url1": "https://live.msnetworks.net/ptv-global/480p.m3u8",
+    "url2": "https://live.msnetworks.net/ptv-global/360p.m3u8",
+    "url3": "https://live.msnetworks.net/ptv-global/240p.m3u8",
+    "url4": "https://live.msnetworks.net/ptv-global/144p.m3u8"
+  },
+  {
+    "id": "avy-khyber",
+    "name": "AVY khyber",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/avy-khyber.png",
+    "url": "https://live.msnetworks.net/avy-khyber/720p.m3u8",
+    "url1": "https://live.msnetworks.net/avy-khyber/480p.m3u8",
+    "url2": "https://live.msnetworks.net/avy-khyber/360p.m3u8",
+    "url3": "https://live.msnetworks.net/avy-khyber/240p.m3u8",
+    "url4": "https://live.msnetworks.net/avy-khyber/144p.m3u8"
+  },
+  {
+    "id": "kay-2",
+    "name": "Kay 2",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/kay-2.png",
+    "url": "https://live.msnetworks.net/kay-2/720p.m3u8",
+    "url1": "https://live.msnetworks.net/kay-2/480p.m3u8",
+    "url2": "https://live.msnetworks.net/kay-2/360p.m3u8",
+    "url3": "https://live.msnetworks.net/kay-2/240p.m3u8",
+    "url4": "https://live.msnetworks.net/kay-2/144p.m3u8"
+  },
+  {
+    "id": "in-plus",
+    "name": "In plus",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/in-plus.png",
+    "url": "https://live.msnetworks.net/in-plus/720p.m3u8",
+    "url1": "https://live.msnetworks.net/in-plus/480p.m3u8",
+    "url2": "https://live.msnetworks.net/in-plus/360p.m3u8",
+    "url3": "https://live.msnetworks.net/in-plus/240p.m3u8",
+    "url4": "https://live.msnetworks.net/in-plus/144p.m3u8"
+  },
+  {
+    "id": "24-news",
+    "name": "24 news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/24-news.png",
+    "url": "https://live.msnetworks.net/24-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/24-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/24-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/24-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/24-news/144p.m3u8"
+  },
+  {
+    "id": "365-news",
+    "name": "365 news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/365-news.png",
+    "url": "https://live.msnetworks.net/365-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/365-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/365-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/365-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/365-news/144p.m3u8"
+  },
+  {
+    "id": "92-news",
+    "name": "92 news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/92-news.png",
+    "url": "https://live.msnetworks.net/92-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/92-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/92-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/92-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/92-news/144p.m3u8"
+  },
+  {
+    "id": "aaj-news",
+    "name": "Aaj news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/aaj-news.png",
+    "url": "https://live.msnetworks.net/aaj-news/480p.m3u8",
+    "url1": "https://live.msnetworks.net/aaj-news/360p.m3u8",
+    "url2": "https://live.msnetworks.net/aaj-news/240p.m3u8",
+    "url3": "https://live.msnetworks.net/aaj-news/144p.m3u8"
+  },
+  {
+    "id": "ary-news",
+    "name": "Ary news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ary-news.png",
+    "url": "https://live.msnetworks.net/ary-news/480p.m3u8",
+    "url1": "https://live.msnetworks.net/ary-news/360p.m3u8",
+    "url2": "https://live.msnetworks.net/ary-news/240p.m3u8",
+    "url3": "https://live.msnetworks.net/ary-news/144p.m3u8"
+  },
+  {
+    "id": "channal-5",
+    "name": "channal 5",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/channel-5.png",
+    "url": "https://live.msnetworks.net/channal-5/720p.m3u8",
+    "url1": "https://live.msnetworks.net/channal-5/480p.m3u8",
+    "url2": "https://live.msnetworks.net/channal-5/360p.m3u8",
+    "url3": "https://live.msnetworks.net/channal-5/240p.m3u8",
+    "url4": "https://live.msnetworks.net/channal-5/144p.m3u8"
+  },
+  {
+    "id": "city-42",
+    "name": "city 42",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/city-42.png",
+    "url": "https://live.msnetworks.net/city-42/720p.m3u8",
+    "url1": "https://live.msnetworks.net/city-42/480p.m3u8",
+    "url2": "https://live.msnetworks.net/city-42/360p.m3u8",
+    "url3": "https://live.msnetworks.net/city-42/240p.m3u8",
+    "url4": "https://live.msnetworks.net/city-42/144p.m3u8"
+  },
+  {
+    "id": "cnn-news",
+    "name": "CNN news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/cnn.png",
+    "url": "https://live.msnetworks.net/cnn-news/480p.m3u8",
+    "url1": "https://live.msnetworks.net/cnn-news/360p.m3u8",
+    "url2": "https://live.msnetworks.net/cnn-news/240p.m3u8",
+    "url3": "https://live.msnetworks.net/cnn-news/144p.m3u8"
+  },
+  {
+    "id": "discover-pk",
+    "name": "Discover pk",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/discover-pk.png",
+    "url": "https://live.msnetworks.net/discover-pk/720p.m3u8",
+    "url1": "https://live.msnetworks.net/discover-pk/480p.m3u8",
+    "url2": "https://live.msnetworks.net/discover-pk/360p.m3u8",
+    "url3": "https://live.msnetworks.net/discover-pk/240p.m3u8",
+    "url4": "https://live.msnetworks.net/discover-pk/144p.m3u8"
+  },
+  {
+    "id": "dunya-news",
+    "name": "dunya news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/dunya-news.png",
+    "url": "https://live.msnetworks.net/dunya-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/dunya-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/dunya-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/dunya-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/dunya-news/144p.m3u8"
+  },
+  {
+    "id": "express-news",
+    "name": "Express news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/express-news.png",
+    "url": "https://live.msnetworks.net/express-news/480p.m3u8",
+    "url1": "https://live.msnetworks.net/express-news/360p.m3u8",
+    "url2": "https://live.msnetworks.net/express-news/240p.m3u8",
+    "url3": "https://live.msnetworks.net/express-news/144p.m3u8"
+  },
+  {
+    "id": "gem-junior",
+    "name": "GEM JUNIOR",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/gem-junior.png",
+    "url": "https://live.msnetworks.net/gem-junior/480p.m3u8",
+    "url1": "https://live.msnetworks.net/gem-junior/360p.m3u8",
+    "url2": "https://live.msnetworks.net/gem-junior/240p.m3u8",
+    "url3": "https://live.msnetworks.net/gem-junior/144p.m3u8"
+  },
+  {
+    "id": "geo-news",
+    "name": "Geo news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/geo-news.png",
+    "url": "https://live.msnetworks.net/geo-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/geo-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/geo-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/geo-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/geo-news/144p.m3u8"
+  },
+  {
+    "id": "hum-news",
+    "name": "Hum news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/hum-news.png",
+    "url": "https://live.msnetworks.net/hum-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/hum-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/hum-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/hum-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/hum-news/144p.m3u8"
+  },
+  {
+    "id": "kidzone",
+    "name": "Kidzone",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/kidzone.png",
+    "url": "https://live.msnetworks.net/kidzone/720p.m3u8",
+    "url1": "https://live.msnetworks.net/kidzone/480p.m3u8",
+    "url2": "https://live.msnetworks.net/kidzone/360p.m3u8",
+    "url3": "https://live.msnetworks.net/kidzone/240p.m3u8",
+    "url4": "https://live.msnetworks.net/kidzone/144p.m3u8"
+  },
+  {
+    "id": "lahore-news",
+    "name": "LAHORE NEWS",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/lahore-news.png",
+    "url": "https://live.msnetworks.net/lahore-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/lahore-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/lahore-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/lahore-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/lahore-news/144p.m3u8"
+  },
+  {
+    "id": "lahore-rang",
+    "name": "LAHORE RANG",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/lahore-rang.png",
+    "url": "https://live.msnetworks.net/lahore-rang/720p.m3u8",
+    "url1": "https://live.msnetworks.net/lahore-rang/480p.m3u8",
+    "url2": "https://live.msnetworks.net/lahore-rang/360p.m3u8",
+    "url3": "https://live.msnetworks.net/lahore-rang/240p.m3u8",
+    "url4": "https://live.msnetworks.net/lahore-rang/144p.m3u8"
+  },
+  {
+    "id": "madani-tv",
+    "name": "Madani tv",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/madani-tv.png",
+    "url": "https://live.msnetworks.net/madani-tv/720p.m3u8",
+    "url1": "https://live.msnetworks.net/madani-tv/480p.m3u8",
+    "url2": "https://live.msnetworks.net/madani-tv/360p.m3u8",
+    "url3": "https://live.msnetworks.net/madani-tv/240p.m3u8",
+    "url4": "https://live.msnetworks.net/madani-tv/144p.m3u8"
+  },
+  {
+    "id": "neo-news",
+    "name": "NEO NEWS",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/neo-news.png",
+    "url": "https://live.msnetworks.net/neo-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/neo-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/neo-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/neo-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/neo-news/144p.m3u8"
+  },
+  {
+    "id": "ptv-news",
+    "name": "Ptv news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/ptv-news.png",
+    "url": "https://live.msnetworks.net/ptv-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/ptv-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/ptv-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/ptv-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/ptv-news/144p.m3u8"
+  },
+  {
+    "id": "public-tv",
+    "name": "public tv",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/public-tv.png",
+    "url": "https://live.msnetworks.net/public-tv/720p.m3u8",
+    "url1": "https://live.msnetworks.net/public-tv/480p.m3u8",
+    "url2": "https://live.msnetworks.net/public-tv/360p.m3u8",
+    "url3": "https://live.msnetworks.net/public-tv/240p.m3u8",
+    "url4": "https://live.msnetworks.net/public-tv/144p.m3u8"
+  },
+  {
+    "id": "samma-news",
+    "name": "samma news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/samaa-news.png",
+    "url": "https://live.msnetworks.net/samma-news/480p.m3u8",
+    "url1": "https://live.msnetworks.net/samma-news/360p.m3u8",
+    "url2": "https://live.msnetworks.net/samma-news/240p.m3u8",
+    "url3": "https://live.msnetworks.net/samma-news/144p.m3u8"
+  },
+  {
+    "id": "saudi-tv",
+    "name": "Saudi tv",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/saudi-tv.png",
+    "url": "https://live.msnetworks.net/saudi-tv/720p.m3u8",
+    "url1": "https://live.msnetworks.net/saudi-tv/480p.m3u8",
+    "url2": "https://live.msnetworks.net/saudi-tv/360p.m3u8",
+    "url3": "https://live.msnetworks.net/saudi-tv/240p.m3u8",
+    "url4": "https://live.msnetworks.net/saudi-tv/144p.m3u8"
+  },
+  {
+    "id": "suno-news",
+    "name": "Suno news",
+    "logo": "https://raw.githubusercontent.com/fawazahmed0/iptv-pakistan/main/logos/suno-news.png",
+    "url": "https://live.msnetworks.net/suno-news/720p.m3u8",
+    "url1": "https://live.msnetworks.net/suno-news/480p.m3u8",
+    "url2": "https://live.msnetworks.net/suno-news/360p.m3u8",
+    "url3": "https://live.msnetworks.net/suno-news/240p.m3u8",
+    "url4": "https://live.msnetworks.net/suno-news/144p.m3u8"
+  }
+]
