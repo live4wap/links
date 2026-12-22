@@ -1,0 +1,672 @@
+[
+  {
+    "id": "fox-sports-501",
+    "name": "Fox Sports 501",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+501"
+  },
+  {
+    "id": "willow-usa",
+    "name": "Willow USA",
+    "logo": "https://via.placeholder.com/150?text=Willow+USA"
+  },
+  {
+    "id": "willow2-usa",
+    "name": "Willow 2 USA",
+    "logo": "https://via.placeholder.com/150?text=Willow+2+USA"
+  },
+  {
+    "id": "skysportscricket-uk",
+    "name": "Sky Sports Cricket UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Cricket+UK"
+  },
+  {
+    "id": "skysport1-nz",
+    "name": "Sky Sport 1 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+1+NZ"
+  },
+  {
+    "id": "skysport2-nz",
+    "name": "Sky Sport 2 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+2+NZ"
+  },
+  {
+    "id": "skysport3-nz",
+    "name": "Sky Sport 3 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+3+NZ"
+  },
+  {
+    "id": "tntsports1-uk",
+    "name": "TNT Sports 1 UK",
+    "logo": "https://via.placeholder.com/150?text=TNT+Sports+1+UK"
+  },
+  {
+    "id": "tntsports2-uk",
+    "name": "TNT Sports 2 UK",
+    "logo": "https://via.placeholder.com/150?text=TNT+Sports+2+UK"
+  },
+  {
+    "id": "tntsports3-uk",
+    "name": "TNT Sports 3 UK",
+    "logo": "https://via.placeholder.com/150?text=TNT+Sports+3+UK"
+  },
+  {
+    "id": "skysportsmainevent-uk",
+    "name": "Sky Sports Main Event UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Main+Event+UK"
+  },
+  {
+    "id": "skysportsmaineventuhd-uk",
+    "name": "Sky Sports Main Event UHD UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Main+Event+UHD+UK"
+  },
+  {
+    "id": "skysportsmix-uk",
+    "name": "Sky Sports Mix UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Mix+UK"
+  },
+  {
+    "id": "skysport4-nz",
+    "name": "Sky Sport 4 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+4+NZ"
+  },
+  {
+    "id": "skysport5-nz",
+    "name": "Sky Sport 5 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+5+NZ"
+  },
+  {
+    "id": "tntsports4-uk",
+    "name": "TNT Sports 4 UK",
+    "logo": "https://via.placeholder.com/150?text=TNT+Sports+4+UK"
+  },
+  {
+    "id": "tntsportsultimate-uk",
+    "name": "TNT Sports Ultimate UK",
+    "logo": "https://via.placeholder.com/150?text=TNT+Sports+Ultimate+UK"
+  },
+  {
+    "id": "skysportselect-nz",
+    "name": "Sky Sport Select NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+Select+NZ"
+  },
+  {
+    "id": "fox-sports-502",
+    "name": "Fox Sports 502",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+502"
+  },
+  {
+    "id": "fox-sports-503",
+    "name": "Fox Sports 503",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+503"
+  },
+  {
+    "id": "fox-sports-504",
+    "name": "Fox Sports 504",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+504"
+  },
+  {
+    "id": "fox-sports-505",
+    "name": "Fox Sports 505",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+505"
+  },
+  {
+    "id": "fox-sports-506",
+    "name": "Fox Sports 506",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+506"
+  },
+  {
+    "id": "fox-sports-507",
+    "name": "Fox Sports 507",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+507"
+  },
+  {
+    "id": "foxdeportes-usa",
+    "name": "Fox Deportes USA",
+    "logo": "https://via.placeholder.com/150?text=Fox+Deportes+USA"
+  },
+  {
+    "id": "skysport6-nz",
+    "name": "Sky Sport 6 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+6+NZ"
+  },
+  {
+    "id": "skysport7-nz",
+    "name": "Sky Sport 7 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+7+NZ"
+  },
+  {
+    "id": "skysport8-nz",
+    "name": "Sky Sport 8 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+8+NZ"
+  },
+  {
+    "id": "skysport9-nz",
+    "name": "Sky Sport 9 NZ",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+9+NZ"
+  },
+  {
+    "id": "sonysportsnetwork-in",
+    "name": "Sony Sports Network IN",
+    "logo": "https://via.placeholder.com/150?text=Sony+Sports+Network+IN"
+  },
+  {
+    "id": "sonysportsnetwork2-in",
+    "name": "Sony Sports Network 2 IN",
+    "logo": "https://via.placeholder.com/150?text=Sony+Sports+Network+2+IN"
+  },
+  {
+    "id": "sonysportsnetwork3-in",
+    "name": "Sony Sports Network 3 IN",
+    "logo": "https://via.placeholder.com/150?text=Sony+Sports+Network+3+IN"
+  },
+  {
+    "id": "sonysportsnetwork4-in",
+    "name": "Sony Sports Network 4 IN",
+    "logo": "https://via.placeholder.com/150?text=Sony+Sports+Network+4+IN"
+  },
+  {
+    "id": "sonysportsnetwork5-in",
+    "name": "Sony Sports Network 5 IN",
+    "logo": "https://via.placeholder.com/150?text=Sony+Sports+Network+5+IN"
+  },
+  {
+    "id": "tsn1-ca",
+    "name": "TSN 1 CA",
+    "logo": "https://via.placeholder.com/150?text=TSN+1+CA"
+  },
+  {
+    "id": "tsn2-ca",
+    "name": "TSN 2 CA",
+    "logo": "https://via.placeholder.com/150?text=TSN+2+CA"
+  },
+  {
+    "id": "tsn3-ca",
+    "name": "TSN 3 CA",
+    "logo": "https://via.placeholder.com/150?text=TSN+3+CA"
+  },
+  {
+    "id": "tsn4-ca",
+    "name": "TSN 4 CA",
+    "logo": "https://via.placeholder.com/150?text=TSN+4+CA"
+  },
+  {
+    "id": "tsn5-ca",
+    "name": "TSN 5 CA",
+    "logo": "https://via.placeholder.com/150?text=TSN+5+CA"
+  },
+  {
+    "id": "fox-sports-1",
+    "name": "Fox Sports 1",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+1"
+  },
+  {
+    "id": "fox-sports-2",
+    "name": "Fox Sports 2",
+    "logo": "https://via.placeholder.com/150?text=Fox+Sports+2"
+  },
+  {
+    "id": "bah2",
+    "name": "BAH 2",
+    "logo": "https://via.placeholder.com/150?text=BAH+2"
+  },
+  {
+    "id": "accn-usa",
+    "name": "ACCN USA",
+    "logo": "https://via.placeholder.com/150?text=ACCN+USA"
+  },
+  {
+    "id": "beinsports-usa",
+    "name": "beIN Sports USA",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+USA"
+  },
+  {
+    "id": "beinsports1-sa",
+    "name": "beIN Sports 1 SA",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+1+SA"
+  },
+  {
+    "id": "beinsports2-sa",
+    "name": "beIN Sports 2 SA",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+2+SA"
+  },
+  {
+    "id": "beinsports3-sa",
+    "name": "beIN Sports 3 SA",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+3+SA"
+  },
+  {
+    "id": "beinsports4-sa",
+    "name": "beIN Sports 4 SA",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+4+SA"
+  },
+  {
+    "id": "beinsports1-fr",
+    "name": "beIN Sports 1 FR",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+1+FR"
+  },
+  {
+    "id": "beinsports2-fr",
+    "name": "beIN Sports 2 FR",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+2+FR"
+  },
+  {
+    "id": "beinsports3-fr",
+    "name": "beIN Sports 3 FR",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+3+FR"
+  },
+  {
+    "id": "beinsports1-tr",
+    "name": "beIN Sports 1 TR",
+    "logo": "https://via.placeholder.com/150?text=beIN+Sports+1+TR"
+  },
+  {
+    "id": "big10-usa",
+    "name": "Big 10 USA",
+    "logo": "https://via.placeholder.com/150?text=Big+10+USA"
+  },
+  {
+    "id": "btnalt-usa",
+    "name": "BTN Alt USA",
+    "logo": "https://via.placeholder.com/150?text=BTN+Alt+USA"
+  },
+  {
+    "id": "canalextra1-pl",
+    "name": "Canal Extra 1 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Extra+1+PL"
+  },
+  {
+    "id": "canalextra2-pl",
+    "name": "Canal Extra 2 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Extra+2+PL"
+  },
+  {
+    "id": "canalsport2-pl",
+    "name": "Canal Sport 2 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Sport+2+PL"
+  },
+  {
+    "id": "canalsport3-pl",
+    "name": "Canal Sport 3 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Sport+3+PL"
+  },
+  {
+    "id": "canalsport4-pl",
+    "name": "Canal Sport 4 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Sport+4+PL"
+  },
+  {
+    "id": "canalsport5-pl",
+    "name": "Canal Sport 5 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Sport+5+PL"
+  },
+  {
+    "id": "canalsport6-pl",
+    "name": "Canal Sport 6 PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Sport+6+PL"
+  },
+  {
+    "id": "canalsport-pl",
+    "name": "Canal Sport PL",
+    "logo": "https://via.placeholder.com/150?text=Canal+Sport+PL"
+  },
+  {
+    "id": "cbssn-usa",
+    "name": "CBSSN USA",
+    "logo": "https://via.placeholder.com/150?text=CBSSN+USA"
+  },
+  {
+    "id": "dazn1-de",
+    "name": "DAZN 1 DE",
+    "logo": "https://via.placeholder.com/150?text=DAZN+1+DE"
+  },
+  {
+    "id": "dazn1-it",
+    "name": "DAZN 1 IT",
+    "logo": "https://via.placeholder.com/150?text=DAZN+1+IT"
+  },
+  {
+    "id": "dazn1-pt",
+    "name": "DAZN 1 PT",
+    "logo": "https://via.placeholder.com/150?text=DAZN+1+PT"
+  },
+  {
+    "id": "dazn1-es",
+    "name": "DAZN 1 ES",
+    "logo": "https://via.placeholder.com/150?text=DAZN+1+ES"
+  },
+  {
+    "id": "dazn1-usa",
+    "name": "DAZN 1 USA",
+    "logo": "https://via.placeholder.com/150?text=DAZN+1+USA"
+  },
+  {
+    "id": "dazn2-de",
+    "name": "DAZN 2 DE",
+    "logo": "https://via.placeholder.com/150?text=DAZN+2+DE"
+  },
+  {
+    "id": "dazn2-es",
+    "name": "DAZN 2 ES",
+    "logo": "https://via.placeholder.com/150?text=DAZN+2+ES"
+  },
+  {
+    "id": "daznf1-es",
+    "name": "DAZN F1 ES",
+    "logo": "https://via.placeholder.com/150?text=DAZN+F1+ES"
+  },
+  {
+    "id": "daznlaliga-es",
+    "name": "DAZN LaLiga ES",
+    "logo": "https://via.placeholder.com/150?text=DAZN+LaLiga+ES"
+  },
+  {
+    "id": "elevensports1-pl",
+    "name": "Eleven Sports 1 PL",
+    "logo": "https://via.placeholder.com/150?text=Eleven+Sports+1+PL"
+  },
+  {
+    "id": "elevensports2-pl",
+    "name": "Eleven Sports 2 PL",
+    "logo": "https://via.placeholder.com/150?text=Eleven+Sports+2+PL"
+  },
+  {
+    "id": "elevensports3-pl",
+    "name": "Eleven Sports 3 PL",
+    "logo": "https://via.placeholder.com/150?text=Eleven+Sports+3+PL"
+  },
+  {
+    "id": "elevensports4-pl",
+    "name": "Eleven Sports 4 PL",
+    "logo": "https://via.placeholder.com/150?text=Eleven+Sports+4+PL"
+  },
+  {
+    "id": "espn-usa",
+    "name": "ESPN USA",
+    "logo": "https://via.placeholder.com/150?text=ESPN+USA"
+  },
+  {
+    "id": "espndeportes-usa",
+    "name": "ESPN Deportes USA",
+    "logo": "https://via.placeholder.com/150?text=ESPN+Deportes+USA"
+  },
+  {
+    "id": "espn2-usa",
+    "name": "ESPN 2 USA",
+    "logo": "https://via.placeholder.com/150?text=ESPN+2+USA"
+  },
+  {
+    "id": "espnews-usa",
+    "name": "ESPNews USA",
+    "logo": "https://via.placeholder.com/150?text=ESPNews+USA"
+  },
+  {
+    "id": "espnu-usa",
+    "name": "ESPNU USA",
+    "logo": "https://via.placeholder.com/150?text=ESPNU+USA"
+  },
+  {
+    "id": "go3sport1-lt",
+    "name": "Go3 Sport 1 LT",
+    "logo": "https://via.placeholder.com/150?text=Go3+Sport+1+LT"
+  },
+  {
+    "id": "go3sport2-lt",
+    "name": "Go3 Sport 2 LT",
+    "logo": "https://via.placeholder.com/150?text=Go3+Sport+2+LT"
+  },
+  {
+    "id": "golfchannel-usa",
+    "name": "Golf Channel USA",
+    "logo": "https://via.placeholder.com/150?text=Golf+Channel+USA"
+  },
+  {
+    "id": "mlbnetwork-usa",
+    "name": "MLB Network USA",
+    "logo": "https://via.placeholder.com/150?text=MLB+Network+USA"
+  },
+  {
+    "id": "motpgp-tv",
+    "name": "MotoGP TV",
+    "logo": "https://via.placeholder.com/150?text=MotoGP+TV"
+  },
+  {
+    "id": "movistardeportes-es",
+    "name": "Movistar Deportes ES",
+    "logo": "https://via.placeholder.com/150?text=Movistar+Deportes+ES"
+  },
+  {
+    "id": "movistardeportes2-es",
+    "name": "Movistar Deportes 2 ES",
+    "logo": "https://via.placeholder.com/150?text=Movistar+Deportes+2+ES"
+  },
+  {
+    "id": "movistardeportes3-es",
+    "name": "Movistar Deportes 3 ES",
+    "logo": "https://via.placeholder.com/150?text=Movistar+Deportes+3+ES"
+  },
+  {
+    "id": "movistarlaliga-es",
+    "name": "Movistar LaLiga ES",
+    "logo": "https://via.placeholder.com/150?text=Movistar+LaLiga+ES"
+  },
+  {
+    "id": "movistarplus-es",
+    "name": "Movistar Plus ES",
+    "logo": "https://via.placeholder.com/150?text=Movistar+Plus+ES"
+  },
+  {
+    "id": "nbatv-usa",
+    "name": "NBA TV USA",
+    "logo": "https://via.placeholder.com/150?text=NBA+TV+USA"
+  },
+  {
+    "id": "nbc-sports-bayarea",
+    "name": "NBC Sports Bay Area",
+    "logo": "https://via.placeholder.com/150?text=NBC+Sports+Bay+Area"
+  },
+  {
+    "id": "nbc-sports-philly",
+    "name": "NBC Sports Philly",
+    "logo": "https://via.placeholder.com/150?text=NBC+Sports+Philly"
+  },
+  {
+    "id": "nflnetwork-usa",
+    "name": "NFL Network USA",
+    "logo": "https://via.placeholder.com/150?text=NFL+Network+USA"
+  },
+  {
+    "id": "nhlnetwork-usa",
+    "name": "NHL Network USA",
+    "logo": "https://via.placeholder.com/150?text=NHL+Network+USA"
+  },
+  {
+    "id": "polsatsport1-pl",
+    "name": "Polsat Sport 1 PL",
+    "logo": "https://via.placeholder.com/150?text=Polsat+Sport+1+PL"
+  },
+  {
+    "id": "polsatsport2-pl",
+    "name": "Polsat Sport 2 PL",
+    "logo": "https://via.placeholder.com/150?text=Polsat+Sport+2+PL"
+  },
+  {
+    "id": "polsatsport3-pl",
+    "name": "Polsat Sport 3 PL",
+    "logo": "https://via.placeholder.com/150?text=Polsat+Sport+3+PL"
+  },
+  {
+    "id": "polsatsportfight-pl",
+    "name": "Polsat Sport Fight PL",
+    "logo": "https://via.placeholder.com/150?text=Polsat+Sport+Fight+PL"
+  },
+  {
+    "id": "premiere-br",
+    "name": "Premiere BR",
+    "logo": "https://via.placeholder.com/150?text=Premiere+BR"
+  },
+  {
+    "id": "premiersports1-ie",
+    "name": "Premier Sports 1 IE",
+    "logo": "https://via.placeholder.com/150?text=Premier+Sports+1+IE"
+  },
+  {
+    "id": "premiersports2-ie",
+    "name": "Premier Sports 2 IE",
+    "logo": "https://via.placeholder.com/150?text=Premier+Sports+2+IE"
+  },
+  {
+    "id": "racernetwork-usa",
+    "name": "Racer Network USA",
+    "logo": "https://via.placeholder.com/150?text=Racer+Network+USA"
+  },
+  {
+    "id": "2p9ptshb",
+    "name": "2p9ptshb",
+    "logo": "https://via.placeholder.com/150?text=2p9ptshb"
+  },
+  {
+    "id": "sec-usa",
+    "name": "SEC USA",
+    "logo": "https://via.placeholder.com/150?text=SEC+USA"
+  },
+  {
+    "id": "skysport24-it",
+    "name": "Sky Sport 24 IT",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+24+IT"
+  },
+  {
+    "id": "skysportuno-it",
+    "name": "Sky Sport Uno IT",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+Uno+IT"
+  },
+  {
+    "id": "skysportbundesliga-de",
+    "name": "Sky Sport Bundesliga DE",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+Bundesliga+DE"
+  },
+  {
+    "id": "skysportf1-de",
+    "name": "Sky Sport F1 DE",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+F1+DE"
+  },
+  {
+    "id": "skysportsaction-uk",
+    "name": "Sky Sports Action UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Action+UK"
+  },
+  {
+    "id": "skysportsf1-uk",
+    "name": "Sky Sports F1 UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+F1+UK"
+  },
+  {
+    "id": "skyf1",
+    "name": "Sky F1",
+    "logo": "https://via.placeholder.com/150?text=Sky+F1"
+  },
+  {
+    "id": "skysportsf1uhd-uk",
+    "name": "Sky Sports F1 UHD UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+F1+UHD+UK"
+  },
+  {
+    "id": "skysportf1-it",
+    "name": "Sky Sport F1 IT",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sport+F1+IT"
+  },
+  {
+    "id": "skysportsfootball-uk",
+    "name": "Sky Sports Football UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Football+UK"
+  },
+  {
+    "id": "skysportsgolf-uk",
+    "name": "Sky Sports Golf UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Golf+UK"
+  },
+  {
+    "id": "skysportsnews-uk",
+    "name": "Sky Sports News UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+News+UK"
+  },
+  {
+    "id": "skysportspremierleague-uk",
+    "name": "Sky Sports Premier League UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Premier+League+UK"
+  },
+  {
+    "id": "skysportsracing-uk",
+    "name": "Sky Sports Racing UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Racing+UK"
+  },
+  {
+    "id": "skysportstennis-uk",
+    "name": "Sky Sports Tennis UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Tennis+UK"
+  },
+  {
+    "id": "skysportsplus-uk",
+    "name": "Sky Sports Plus UK",
+    "logo": "https://via.placeholder.com/150?text=Sky+Sports+Plus+UK"
+  },
+  {
+    "id": "sporttv1-pt",
+    "name": "Sport TV 1 PT",
+    "logo": "https://via.placeholder.com/150?text=Sport+TV+1+PT"
+  },
+  {
+    "id": "sporttv2-pt",
+    "name": "Sport TV 2 PT",
+    "logo": "https://via.placeholder.com/150?text=Sport+TV+2+PT"
+  },
+  {
+    "id": "sporttv3-pt",
+    "name": "Sport TV 3 PT",
+    "logo": "https://via.placeholder.com/150?text=Sport+TV+3+PT"
+  },
+  {
+    "id": "sporttv4-pt",
+    "name": "Sport TV 4 PT",
+    "logo": "https://via.placeholder.com/150?text=Sport+TV+4+PT"
+  },
+  {
+    "id": "sporttv5-pt",
+    "name": "Sport TV 5 PT",
+    "logo": "https://via.placeholder.com/150?text=Sport+TV+5+PT"
+  },
+  {
+    "id": "sportdigitalfussball-de",
+    "name": "Sportdigital Fussball DE",
+    "logo": "https://via.placeholder.com/150?text=Sportdigital+Fussball+DE"
+  },
+  {
+    "id": "live1sport",
+    "name": "Live 1 Sport",
+    "logo": "https://via.placeholder.com/150?text=Live+1+Sport"
+  },
+  {
+    "id": "tennischannel-usa",
+    "name": "Tennis Channel USA",
+    "logo": "https://via.placeholder.com/150?text=Tennis+Channel+USA"
+  },
+  {
+    "id": "tudn-usa",
+    "name": "TUDN USA",
+    "logo": "https://via.placeholder.com/150?text=TUDN+USA"
+  },
+  {
+    "id": "tycsports-usa",
+    "name": "TyC Sports USA",
+    "logo": "https://via.placeholder.com/150?text=TyC+Sports+USA"
+  },
+  {
+    "id": "ufc-fight-pass",
+    "name": "UFC Fight Pass",
+    "logo": "https://via.placeholder.com/150?text=UFC+Fight+Pass"
+  },
+  {
+    "id": "wapadeportes-usa",
+    "name": "WAPA Deportes USA",
+    "logo": "https://via.placeholder.com/150?text=WAPA+Deportes+USA"
+  }
+]
