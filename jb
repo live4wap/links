@@ -1,4 +1,170 @@
+
+
 [
+    {
+        "name": "Star Sports Select 2 HD",
+        "id": "1295",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/98/79/302114_1763719750811_l_medium.jpg",
+        "keyId": "1bbc79c73c335dd9be1fdaba263cacf8",
+        "key": "88952c834bf92ddfd1f3d40212bf42e0,316a850df3d255f5b50774ad9bd866d5:5eeecf6e04f9c35dd643413a5cc2803a",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports Select 2",
+        "id": "1290",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/98/48/301989_1749664475828_l_medium.jpg",
+        "keyId": "a5f3ec305a9a5a2aaf00f8483ce7039f",
+        "key": "5b25a20c72083d0db3e7efb291c5a20f,5a43af0f73975f798c668512bc643b64:7488141710c48360e6e3ad5d0f98cf0c",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_Select_2_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports Select 1 HD",
+        "id": "1294",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/96/65/302113_1753203781039_l_medium.jpg",
+        "keyId": "bdfc4d97c57052849d4cafe9402fdae3",
+        "key": "e7348adc76a740b693de30380e38e086,45ea664a7bcd5479ab2c42c2f0052f47:7485100038ae78c1bb4cf571c4fc697e",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 3",
+        "id": "1298",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/78/2/302117_1753186010525_l_medium.jpg",
+        "keyId": "ae4508b7827c589c8623c03a4bbc0f07",
+        "key": "dbf85f67ee0f24f88dd7debfe90c476d,919690b0ede755669ea297e6e1a275ec:0e1f225968af27c8943850a4129b064f",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_3_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 2 Telugu HD",
+        "id": "1302",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/84/67/302121_1753185948642_l_medium.jpg",
+        "keyId": "fb30e4afa259567692fd286b06947d9a",
+        "key": "bcbcd7f4101f7df396607cd0bd519140,5babc69dcf845bc78706e4a0f6675c40:f24a832663dc9913d628c7e120eb7f48",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 2 Tamil HD",
+        "id": "1301",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/50/43/302120_1753202207980_l_medium.jpg",
+        "keyId": "2e6e93dbc92656de9d03d9460a930a36",
+        "key": "c16aec88cb2c127f08bb97eb492ae3f1,e18951dac398557aa1e2256efc007828:b0caf44b955a48a90a9a38652c2e9b21",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 2 Kannada",
+        "id": "1291",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/11/37/301993_1753188280006_l_medium.jpg",
+        "keyId": "27e79f0737bc52ecbcdfb25ea972c603",
+        "key": "81430e7fc368866243738ffe568805cd,780a1104262c50ab846325ff8a06c11e:d9838bbde5a0efa34ee1c7d9b2c8671b",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_2_Kannada_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 2 HD",
+        "id": "1289",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/41/51/301983_1768757796137_l_medium.jpg",
+        "keyId": "3b45ade126d95a9583347d9ba4494584",
+        "key": "9cb0d0b827037b2613a4d8bdfec61ad7,83ef4d96bd6f54aaa0c39431fc95a862:58a0703bd6725b788ddbd8baacc4a15e",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_HD2_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 2",
+        "id": "1297",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/11/30/302116_1753202249350_l_medium.jpg",
+        "keyId": "48d4624e2b10590dbe4cc4bf7d541303",
+        "key": "5ace83d70eb7d6e8f5ca1cb9675143af,0149c1e7c74252efa60e536e41226b61:caeb1f778a55023f1f5a73910d935f95",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_2_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Telugu HD",
+        "id": "1304",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/19/57/302123_1753189676336_l_medium.jpg",
+        "keyId": "f9142258dfc95b848e1e7d722897aebb",
+        "key": "03dcb4e2765981515c7d44efcc5e333a,7be7a0cefcca58bc86755cd92de0f7a7:ea2c849bb0329e1c8915e71ec986286c",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Telugu",
+        "id": "1300",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/26/67/302119_1753202588449_l_medium.jpg",
+        "keyId": "4bbc4529926a582cad95e2da0fdb541d",
+        "key": "16262a4f1f95be580b196b05da09bd66,5e94c09a7bca55bf89f0dd23bf60b940:8d84a5cede54f34374aaa56c99e458d6",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Tamil HD",
+        "id": "1303",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/19/19/302122_1753202507581_l_medium.jpg",
+        "keyId": "033f643508f75908924fd21983ce20d1",
+        "key": "8cdcf27872c7b02cb5eba27801b04de6,f7d79dc174d25610ad96b1798935d268:921a9b69b56ae76924dd7f6b866e18f5",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Tamil",
+        "id": "1292",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/69/73/301995_1753199517868_l_medium.jpg",
+        "keyId": "4dce09f1214350c99601f5b22dce2185",
+        "key": "548dc677fb58ae2e2072aec3ae4b8605,2f9403b1a17b59eb95b0639d439fc0ff:aa729bde3646a143d5a6de285eafa4be",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Kannada",
+        "id": "1299",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/13/91/302118_1753188136273_l_medium.jpg",
+        "keyId": "2394ea8d6a4656d18b61c6f391d73e5d",
+        "key": "35aca74f1542dfede08287432b7b21e9,470e5bd4c6b7580c9f0aeaa9e3cd4d8f:257bafb1ab93c8e57842b27e703d09fa",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Kannada_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Hindi HD",
+        "id": "1288",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/5/6/301982_1760005839122_l_medium.jpg",
+        "keyId": "80404769d6035d67820b6748c6110b89",
+        "key": "d85c746c453448cf0947319969b65b97,d1bd713614635247994c91b2644b4680:c60725e2136b2a3bd33e0adbc1c94d9e",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1 Hindi",
+        "id": "1293",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/13/81/302112_1753186301051_l_medium.jpg",
+        "keyId": "c0eeda4d3fdc5730b9c526562c08fa72",
+        "key": "6f17d7d5edcb861ee58d251e49b713cb,6bf7ac782bd15e5f83847b4246535b8b:41f7502596833282ceba47a554d220b0",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "Star Sports 1",
+        "id": "1296",
+        "category": "Sports",
+        "logo": "https://img.media.jio.com/tvpimages/56/92/302115_1796890097075_l_medium.jpg",
+        "keyId": "2ac7fece67735e24bceb555d9586481e",
+        "key": "2cbd0f3e258ae0e5aa57e3c3b31b72ea,7970ca02215e5b2a8a968b376e784165:d2a503b10edea07df49f05a77edb1e00",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Star_Sports_1_MOB/WDVLive/index.mpd"
+    },
+    {
+        "name": "SET HD",
+        "id": "31",
+        "category": "Entertainment",
+        "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png",
+        "keyId": "23773d4ad00f55ea9d40dc7e257a4062",
+        "key": "f73e97a916602c2fe979e934f5fc07bf,5403026864305c3d8aad466e8e5242be:27e356db3b063163610b6cac28a63734",
+        "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/Sony_HD_MOB/WDVLive/index.mpd"
+    },
+
+
     {
         "name": "ZOOM",
         "id": "89",
